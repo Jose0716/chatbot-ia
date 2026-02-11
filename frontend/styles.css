@@ -1,0 +1,65 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f4f8;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+/* Tarjeta blanca (login y chat) */
+.card {
+  background: white;
+  padding: 20px;
+  width: 400px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,.1);
+}
+
+/* Clase para ocultar elementos */
+.hidden {
+  display: none;
+}
+
+/* Inputs de texto */
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+/* Botones */
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+/* Mensajes de error */
+.error {
+  color: red;
+}
+
+/* Contenedor de mensajes del chat */
+#messages {
+  height: 200px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+/* Mensajes del usuario */
+.msg-user {
+  text-align: right;
+  color: blue;
+}
+
+/* Mensajes del bot */
+.msg-bot {
+  text-align: left;
+  color: green;
+}
+
+/* Fila del input y botón */
+.input-row {
+  display: flex;
+  gap: 5px;
+}

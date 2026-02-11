@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chatbot Universitario</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div id="login" class="card">
+  <h2>🎓 Chatbot CUN</h2>
+  <input type="text" id="cedula" placeholder="Ingresa tu cédula" />
+  <button onclick="login()">Ingresar</button>
+  <p id="login-error" class="error"></p>
+</div>
+
+<div id="chat" class="card hidden">
+  <h3 id="welcome"></h3>
+
+  <div id="messages"></div>
+
+  <div class="input-row">
+    <input type="text" id="messageInput" placeholder="Escribe tu mensaje..." />
+    <button onclick="sendMessage()">➤</button>
+  </div>
+
+  <div>
+    <h4>💡 Sugerencias</h4>
+    <ul id="suggestions"></ul>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
